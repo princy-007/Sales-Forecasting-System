@@ -177,6 +177,18 @@ Random Forest Regressor achieved the lowest RMSE, making it the preferred model 
 - Promotions have a noticeable impact on sales.
 - Time-based features improve forecasting performance.
 
+## Dataset
+
+The dataset is not included in this repository because of GitHub's file size limits.
+
+You can download it from:
+https://www.kaggle.com/competitions/store-sales-time-series-forecasting/data
+
+
+## Trained Model
+
+The trained Random Forest model is not included because its size exceeds GitHub's file size limit.
+
 ---
 
 ## 🚀 Future Improvements
